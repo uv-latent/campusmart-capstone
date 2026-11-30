@@ -1,0 +1,171 @@
+{
+  "filter": {
+    "variance_kept": [
+      "age",
+      "loyalty_points",
+      "order_count",
+      "total_spend_log",
+      "total_spend_boxcox",
+      "avg_order_value",
+      "avg_rating",
+      "avg_discount",
+      "avg_delivery_days",
+      "category_diversity",
+      "days_since_last_order",
+      "plan_tier_ordinal",
+      "signup_year",
+      "signup_month",
+      "signup_dayofweek",
+      "signup_is_weekend",
+      "review_length",
+      "review_word_count",
+      "positive_word_count",
+      "negative_word_count",
+      "store_visitors_at_signup",
+      "store_visitors_lag1",
+      "store_visitors_rolling3",
+      "store_visitors_rolling7",
+      "signup_campaign_flag",
+      "is_high_value_next_30d"
+    ],
+    "variance_dropped": [
+      "return_rate"
+    ],
+    "low_variance_shape": [
+      1200,
+      26
+    ],
+    "highly_correlated_pairs": [
+      "review_length",
+      "review_word_count"
+    ],
+    "target_correlations": {
+      "plan_tier_ordinal": 0.222,
+      "order_count": 0.186,
+      "review_word_count": 0.186,
+      "review_length": 0.185,
+      "category_diversity": 0.166,
+      "positive_word_count": 0.165,
+      "total_spend_boxcox": 0.109,
+      "total_spend_log": 0.091,
+      "negative_word_count": 0.058,
+      "store_visitors_rolling3": 0.042,
+      "store_visitors_rolling7": 0.036,
+      "signup_year": 0.034,
+      "store_visitors_lag1": 0.028,
+      "signup_campaign_flag": 0.028,
+      "store_visitors_at_signup": 0.022,
+      "avg_discount": 0.019,
+      "avg_delivery_days": 0.01,
+      "avg_order_value": 0.005,
+      "signup_month": -0.001,
+      "avg_rating": -0.012,
+      "return_rate": -0.016,
+      "signup_is_weekend": -0.017,
+      "signup_dayofweek": -0.018,
+      "age": -0.019,
+      "loyalty_points": -0.028,
+      "days_since_last_order": -0.121
+    }
+  },
+  "rfe": {
+    "selected": [
+      "total_spend_log",
+      "avg_rating",
+      "avg_delivery_days",
+      "category_diversity",
+      "return_rate",
+      "plan_tier_ordinal",
+      "negative_word_count",
+      "signup_campaign_flag"
+    ],
+    "ranking": {
+      "age": 7,
+      "loyalty_points": 19,
+      "order_count": 9,
+      "total_spend_log": 1,
+      "total_spend_boxcox": 8,
+      "avg_order_value": 17,
+      "avg_rating": 1,
+      "avg_discount": 3,
+      "avg_delivery_days": 1,
+      "category_diversity": 1,
+      "return_rate": 1,
+      "days_since_last_order": 11,
+      "plan_tier_ordinal": 1,
+      "signup_year": 16,
+      "signup_month": 12,
+      "signup_dayofweek": 2,
+      "signup_is_weekend": 5,
+      "review_length": 10,
+      "review_word_count": 6,
+      "positive_word_count": 4,
+      "negative_word_count": 1,
+      "store_visitors_at_signup": 14,
+      "store_visitors_lag1": 15,
+      "store_visitors_rolling3": 13,
+      "store_visitors_rolling7": 18,
+      "signup_campaign_flag": 1
+    }
+  },
+  "embedded": {
+    "importances": {
+      "days_since_last_order": 0.0657,
+      "loyalty_points": 0.0652,
+      "review_length": 0.0619,
+      "avg_order_value": 0.0605,
+      "total_spend_boxcox": 0.0554,
+      "avg_delivery_days": 0.0546,
+      "store_visitors_lag1": 0.0531,
+      "store_visitors_at_signup": 0.0522,
+      "total_spend_log": 0.0518,
+      "avg_discount": 0.0512,
+      "store_visitors_rolling3": 0.0504,
+      "store_visitors_rolling7": 0.0497,
+      "avg_rating": 0.0472,
+      "age": 0.0424,
+      "positive_word_count": 0.0311,
+      "signup_month": 0.03,
+      "review_word_count": 0.0284,
+      "plan_tier_ordinal": 0.027,
+      "order_count": 0.0262,
+      "signup_dayofweek": 0.025,
+      "category_diversity": 0.0215,
+      "return_rate": 0.0186,
+      "negative_word_count": 0.0151,
+      "signup_year": 0.0056,
+      "signup_campaign_flag": 0.0054,
+      "signup_is_weekend": 0.0049
+    },
+    "selected": [
+      "loyalty_points",
+      "total_spend_log",
+      "total_spend_boxcox",
+      "avg_order_value",
+      "avg_rating",
+      "avg_discount",
+      "avg_delivery_days",
+      "days_since_last_order",
+      "review_length",
+      "store_visitors_at_signup",
+      "store_visitors_lag1",
+      "store_visitors_rolling3",
+      "store_visitors_rolling7"
+    ]
+  },
+  "pca": {
+    "explained_variance_ratio": [
+      0.2583,
+      0.1463
+    ],
+    "cumulative": 0.4046,
+    "n_components": 2
+  },
+  "tsne": {
+    "method": "tsne",
+    "shape": [
+      1200,
+      2
+    ]
+  }
+}

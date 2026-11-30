@@ -1,0 +1,23 @@
+[
+  {
+    "boxcox_lambda":0.3052,
+    "engineered_columns":[
+      "plan_tier_ordinal",
+      "total_spend_log",
+      "total_spend_boxcox",
+      "signup_year",
+      "signup_month",
+      "signup_dayofweek",
+      "signup_is_weekend",
+      "review_length",
+      "review_word_count",
+      "positive_word_count",
+      "negative_word_count",
+      "store_visitors_at_signup",
+      "store_visitors_lag1",
+      "store_visitors_rolling3",
+      "store_visitors_rolling7",
+      "signup_campaign_flag"
+    ]
+  }
+]

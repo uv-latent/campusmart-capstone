@@ -1,0 +1,807 @@
+{
+  "page": 1,
+  "per_page": 50,
+  "total": 50,
+  "customers": [
+    {
+      "id": "C1008",
+      "profile": {
+        "name": "Student 1008",
+        "age": 26.0,
+        "email": "c1008@north.campusmart.example"
+      },
+      "location": {
+        "zone": "North",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 3989
+      }
+    },
+    {
+      "id": "C0812",
+      "profile": {
+        "name": "Student 0812",
+        "age": 33.0,
+        "email": "c0812@west.campusmart.example"
+      },
+      "location": {
+        "zone": "West",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 3634
+      }
+    },
+    {
+      "id": "C1132",
+      "profile": {
+        "name": "Student 1132",
+        "age": 29.0,
+        "email": "c1132@north.campusmart.example"
+      },
+      "location": {
+        "zone": "North",
+        "city": "Pune"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 1203
+      }
+    },
+    {
+      "id": "C0225",
+      "profile": {
+        "name": "Student 0225",
+        "age": 30.0,
+        "email": "c0225@west.campusmart.example"
+      },
+      "location": {
+        "zone": "West",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 437
+      }
+    },
+    {
+      "id": "C0757",
+      "profile": {
+        "name": "Student 0757",
+        "age": 31.0,
+        "email": "c0757@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 1813
+      }
+    },
+    {
+      "id": "C0444",
+      "profile": {
+        "name": "Student 0444",
+        "age": 26.0,
+        "email": "c0444@east.campusmart.example"
+      },
+      "location": {
+        "zone": "East",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 1558
+      }
+    },
+    {
+      "id": "C0335",
+      "profile": {
+        "name": "Student 0335",
+        "age": 25.0,
+        "email": "c0335@east.campusmart.example"
+      },
+      "location": {
+        "zone": "East",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 4346
+      }
+    },
+    {
+      "id": "C0613",
+      "profile": {
+        "name": "Student 0613",
+        "age": 31.0,
+        "email": "c0613@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Pune"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 4038
+      }
+    },
+    {
+      "id": "C0818",
+      "profile": {
+        "name": "Student 0818",
+        "age": 19.0,
+        "email": "c0818@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Premium",
+        "points": 312
+      }
+    },
+    {
+      "id": "C0635",
+      "profile": {
+        "name": "Student 0635",
+        "age": 20.0,
+        "email": "c0635@north.campusmart.example"
+      },
+      "location": {
+        "zone": "North",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 1122
+      }
+    },
+    {
+      "id": "C0330",
+      "profile": {
+        "name": "Student 0330",
+        "age": 27.0,
+        "email": "c0330@east.campusmart.example"
+      },
+      "location": {
+        "zone": "East",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 4663
+      }
+    },
+    {
+      "id": "C0333",
+      "profile": {
+        "name": "Student 0333",
+        "age": 22.0,
+        "email": "c0333@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Premium",
+        "points": 3082
+      }
+    },
+    {
+      "id": "C1147",
+      "profile": {
+        "name": "Student 1147",
+        "age": 27.0,
+        "email": "c1147@east.campusmart.example"
+      },
+      "location": {
+        "zone": "East",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 2378
+      }
+    },
+    {
+      "id": "C0098",
+      "profile": {
+        "name": "Student 0098",
+        "age": 29.0,
+        "email": "c0098@east.campusmart.example"
+      },
+      "location": {
+        "zone": "East",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 2686
+      }
+    },
+    {
+      "id": "C0016",
+      "profile": {
+        "name": "Student 0016",
+        "age": 31.0,
+        "email": "c0016@east.campusmart.example"
+      },
+      "location": {
+        "zone": "East",
+        "city": "Pune"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 817
+      }
+    },
+    {
+      "id": "C0525",
+      "profile": {
+        "name": "Student 0525",
+        "age": 23.0,
+        "email": "c0525@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 1455
+      }
+    },
+    {
+      "id": "C0293",
+      "profile": {
+        "name": "Student 0293",
+        "age": 35.0,
+        "email": "c0293@north.campusmart.example"
+      },
+      "location": {
+        "zone": "North",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 272
+      }
+    },
+    {
+      "id": "C0791",
+      "profile": {
+        "name": "Student 0791",
+        "age": 18.0,
+        "email": "c0791@west.campusmart.example"
+      },
+      "location": {
+        "zone": "West",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 510
+      }
+    },
+    {
+      "id": "C0625",
+      "profile": {
+        "name": "Student 0625",
+        "age": 28.0,
+        "email": "c0625@north.campusmart.example"
+      },
+      "location": {
+        "zone": "North",
+        "city": "Pune"
+      },
+      "loyalty": {
+        "tier": "Premium",
+        "points": 1601
+      }
+    },
+    {
+      "id": "C0652",
+      "profile": {
+        "name": "Student 0652",
+        "age": 29.0,
+        "email": "c0652@north.campusmart.example"
+      },
+      "location": {
+        "zone": "North",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 4407
+      }
+    },
+    {
+      "id": "C0457",
+      "profile": {
+        "name": "Student 0457",
+        "age": 19.0,
+        "email": "c0457@west.campusmart.example"
+      },
+      "location": {
+        "zone": "West",
+        "city": "Chennai"
+      },
+      "loyalty": {
+        "tier": "Premium",
+        "points": 406
+      }
+    },
+    {
+      "id": "C0205",
+      "profile": {
+        "name": "Student 0205",
+        "age": 25.0,
+        "email": "c0205@north.campusmart.example"
+      },
+      "location": {
+        "zone": " north ",
+        "city": "Chennai"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 3059
+      }
+    },
+    {
+      "id": "C0718",
+      "profile": {
+        "name": "Student 0718",
+        "age": 26.0,
+        "email": "c0718@north.campusmart.example"
+      },
+      "location": {
+        "zone": "North",
+        "city": "Bangalore"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 1198
+      }
+    },
+    {
+      "id": "C1166",
+      "profile": {
+        "name": "Student 1166",
+        "age": 18.0,
+        "email": "c1166@north.campusmart.example"
+      },
+      "location": {
+        "zone": "North",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 4136
+      }
+    },
+    {
+      "id": "C0566",
+      "profile": {
+        "name": "Student 0566",
+        "age": 21.0,
+        "email": "c0566@west.campusmart.example"
+      },
+      "location": {
+        "zone": "West",
+        "city": "Bangalore"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 866
+      }
+    },
+    {
+      "id": "C0414",
+      "profile": {
+        "name": "Student 0414",
+        "age": 19.0,
+        "email": "c0414@west.campusmart.example"
+      },
+      "location": {
+        "zone": "West",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 287
+      }
+    },
+    {
+      "id": "C0323",
+      "profile": {
+        "name": "Student 0323",
+        "age": 28.0,
+        "email": "c0323@east.campusmart.example"
+      },
+      "location": {
+        "zone": "East",
+        "city": "Pune"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 1296
+      }
+    },
+    {
+      "id": "C0852",
+      "profile": {
+        "name": "Student 0852",
+        "age": 32.0,
+        "email": "c0852@east.campusmart.example"
+      },
+      "location": {
+        "zone": " east ",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 792
+      }
+    },
+    {
+      "id": "C0696",
+      "profile": {
+        "name": "Student 0696",
+        "age": 21.0,
+        "email": "c0696@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 4769
+      }
+    },
+    {
+      "id": "C1110",
+      "profile": {
+        "name": "Student 1110",
+        "age": 17.0,
+        "email": "c1110@north.campusmart.example"
+      },
+      "location": {
+        "zone": "North",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 2151
+      }
+    },
+    {
+      "id": "C0432",
+      "profile": {
+        "name": "Student 0432",
+        "age": 31.0,
+        "email": "c0432@east.campusmart.example"
+      },
+      "location": {
+        "zone": "East",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 1134
+      }
+    },
+    {
+      "id": "C0846",
+      "profile": {
+        "name": "Student 0846",
+        "age": 17.0,
+        "email": "c0846@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Premium",
+        "points": 3604
+      }
+    },
+    {
+      "id": "C0545",
+      "profile": {
+        "name": "Student 0545",
+        "age": 32.0,
+        "email": "c0545@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 3422
+      }
+    },
+    {
+      "id": "C0295",
+      "profile": {
+        "name": "Student 0295",
+        "age": 27.0,
+        "email": "c0295@east.campusmart.example"
+      },
+      "location": {
+        "zone": "East",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Premium",
+        "points": 3546
+      }
+    },
+    {
+      "id": "C0660",
+      "profile": {
+        "name": "Student 0660",
+        "age": 22.0,
+        "email": "c0660@west.campusmart.example"
+      },
+      "location": {
+        "zone": "West",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 1493
+      }
+    },
+    {
+      "id": "C1129",
+      "profile": {
+        "name": "Student 1129",
+        "age": 27.0,
+        "email": "c1129@north.campusmart.example"
+      },
+      "location": {
+        "zone": "North",
+        "city": "Bangalore"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 4847
+      }
+    },
+    {
+      "id": "C0928",
+      "profile": {
+        "name": "Student 0928",
+        "age": 22.0,
+        "email": "c0928@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Bangalore"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 3672
+      }
+    },
+    {
+      "id": "C0021",
+      "profile": {
+        "name": "Student 0021",
+        "age": 26.0,
+        "email": "c0021@east.campusmart.example"
+      },
+      "location": {
+        "zone": "East",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Premium",
+        "points": 4489
+      }
+    },
+    {
+      "id": "C0507",
+      "profile": {
+        "name": "Student 0507",
+        "age": 27.0,
+        "email": "c0507@north.campusmart.example"
+      },
+      "location": {
+        "zone": "North",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 945
+      }
+    },
+    {
+      "id": "C0378",
+      "profile": {
+        "name": "Student 0378",
+        "age": 31.0,
+        "email": "c0378@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Chennai"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 2447
+      }
+    },
+    {
+      "id": "C0727",
+      "profile": {
+        "name": "Student 0727",
+        "age": 30.0,
+        "email": "c0727@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Chennai"
+      },
+      "loyalty": {
+        "tier": "Premium",
+        "points": 1716
+      }
+    },
+    {
+      "id": "C0370",
+      "profile": {
+        "name": "Student 0370",
+        "age": 31.0,
+        "email": "c0370@north.campusmart.example"
+      },
+      "location": {
+        "zone": "North",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 3583
+      }
+    },
+    {
+      "id": "C0686",
+      "profile": {
+        "name": "Student 0686",
+        "age": 32.0,
+        "email": "c0686@west.campusmart.example"
+      },
+      "location": {
+        "zone": "West",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 3938
+      }
+    },
+    {
+      "id": "C0195",
+      "profile": {
+        "name": "Student 0195",
+        "age": 35.0,
+        "email": "c0195@north.campusmart.example"
+      },
+      "location": {
+        "zone": "North",
+        "city": "Pune"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 1555
+      }
+    },
+    {
+      "id": "C0042",
+      "profile": {
+        "name": "Student 0042",
+        "age": 31.0,
+        "email": "c0042@west.campusmart.example"
+      },
+      "location": {
+        "zone": "West",
+        "city": "Chennai"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 1923
+      }
+    },
+    {
+      "id": "C0056",
+      "profile": {
+        "name": "Student 0056",
+        "age": 17.0,
+        "email": "c0056@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Premium",
+        "points": 4086
+      }
+    },
+    {
+      "id": "C0361",
+      "profile": {
+        "name": "Student 0361",
+        "age": 33.0,
+        "email": "c0361@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 2341
+      }
+    },
+    {
+      "id": "C0576",
+      "profile": {
+        "name": "Student 0576",
+        "age": 24.0,
+        "email": "c0576@east.campusmart.example"
+      },
+      "location": {
+        "zone": "East",
+        "city": "Mumbai"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 976
+      }
+    },
+    {
+      "id": "C0765",
+      "profile": {
+        "name": "Student 0765",
+        "age": 23.0,
+        "email": "c0765@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Standard",
+        "points": 916
+      }
+    },
+    {
+      "id": "C0366",
+      "profile": {
+        "name": "Student 0366",
+        "age": 26.0,
+        "email": "c0366@south.campusmart.example"
+      },
+      "location": {
+        "zone": "South",
+        "city": "Delhi"
+      },
+      "loyalty": {
+        "tier": "Basic",
+        "points": 1621
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "bar_axes_start_at_zero": true,
+  "full_time_range_shown": true,
+  "consistent_palette": true,
+  "one_sentence_takeaway_per_chart": true,
+  "leakage_columns_detected": [],
+  "leakage_columns_dropped": true,
+  "sampling_bias_note": "Data is synthetic and balanced across campus zones; findings are illustrative, not claims about a real student population.",
+  "cherry_picking_note": "All available dates are plotted; no subset was selected to flatter the trend.",
+  "axis_note": "Bar charts use a zero baseline so length encodes value honestly.",
+  "all_passed": true
+}

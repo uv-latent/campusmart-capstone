@@ -1,0 +1,65 @@
+{
+  "customers": {
+    "rows_before": 1218,
+    "rows_after": 1200,
+    "duplicates_removed": 18
+  },
+  "orders": {
+    "rows_before": 9090,
+    "rows_after": 9000,
+    "duplicates_removed": 90,
+    "outlier_summary": [
+      {
+        "column": "unit_price",
+        "iqr_lower": -424.31,
+        "iqr_upper": 902.2,
+        "iqr_outliers": 975,
+        "zscore_outliers": 278,
+        "combined_outliers": 975
+      },
+      {
+        "column": "line_total",
+        "iqr_lower": -1117.75,
+        "iqr_upper": 2341.85,
+        "iqr_outliers": 1065,
+        "zscore_outliers": 285,
+        "combined_outliers": 1065
+      },
+      {
+        "column": "delivery_days",
+        "iqr_lower": -1.0,
+        "iqr_upper": 7.0,
+        "iqr_outliers": 5,
+        "zscore_outliers": 5,
+        "combined_outliers": 5
+      }
+    ]
+  },
+  "daily_traffic": {
+    "rows_before": 395,
+    "rows_after": 395,
+    "outlier_summary": [
+      {
+        "column": "visitors",
+        "iqr_lower": 468.75,
+        "iqr_upper": 1350.75,
+        "iqr_outliers": 0,
+        "zscore_outliers": 0,
+        "combined_outliers": 0
+      },
+      {
+        "column": "revenue",
+        "iqr_lower": 3403.83,
+        "iqr_upper": 23649.65,
+        "iqr_outliers": 9,
+        "zscore_outliers": 3,
+        "combined_outliers": 9
+      }
+    ]
+  },
+  "processed_paths": {
+    "customers": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\processed\\customers_clean_v1.0_seed42.csv",
+    "orders": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\processed\\orders_clean_v1.0_seed42.csv",
+    "traffic": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\processed\\daily_traffic_clean_v1.0_seed42.csv"
+  }
+}

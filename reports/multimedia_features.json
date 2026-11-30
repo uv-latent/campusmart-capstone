@@ -1,0 +1,11 @@
+{
+  "shape": [
+    8,
+    8
+  ],
+  "mean_intensity": 0.4021,
+  "std_intensity": 0.2659,
+  "dark_pixel_ratio": 0.75,
+  "horizontal_edge_strength": 0.1239,
+  "note": "Pixels are features here; CNNs would learn them automatically."
+}

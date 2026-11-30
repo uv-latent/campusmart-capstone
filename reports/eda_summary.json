@@ -1,0 +1,319 @@
+{
+  "questions": [
+    {
+      "question": "What does a typical order value look like?",
+      "type": "univariate"
+    },
+    {
+      "question": "Do higher ratings accompany longer delivery times?",
+      "type": "bivariate"
+    },
+    {
+      "question": "Which campus zone spends the most per order?",
+      "type": "multivariate"
+    },
+    {
+      "question": "Is revenue trending up and does it repeat weekly?",
+      "type": "time series"
+    }
+  ],
+  "order_numeric_summary": {
+    "unit_price": {
+      "count": 9000.0,
+      "mean": 374.05814888888887,
+      "std": 574.5422766521355,
+      "min": 18.22,
+      "25%": 73.1275,
+      "50%": 114.24000000000001,
+      "75%": 404.755,
+      "max": 3989.14,
+      "missing": 0,
+      "unique": 7718
+    },
+    "quantity": {
+      "count": 9000.0,
+      "mean": 3.0225555555555554,
+      "std": 1.4191717173754563,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 5.0,
+      "missing": 0,
+      "unique": 5
+    },
+    "discount_pct": {
+      "count": 9000.0,
+      "mean": 5.697222222222222,
+      "std": 5.9328195367727465,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 5.0,
+      "75%": 10.0,
+      "max": 20.0,
+      "missing": 0,
+      "unique": 5
+    },
+    "delivery_days": {
+      "count": 9000.0,
+      "mean": 3.1265555555555555,
+      "std": 1.5395967574659795,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 30.0,
+      "missing": 0,
+      "unique": 11
+    },
+    "rating": {
+      "count": 9000.0,
+      "mean": 3.9625555555555554,
+      "std": 1.0398430702024688,
+      "min": 1.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 5.0,
+      "max": 5.0,
+      "missing": 0,
+      "unique": 5
+    },
+    "line_total": {
+      "count": 9000.0,
+      "mean": 1060.6504322222222,
+      "std": 1867.0705490696685,
+      "min": 24.82,
+      "25%": 179.60250000000002,
+      "50%": 341.195,
+      "75%": 1044.5025,
+      "max": 17131.59,
+      "missing": 0,
+      "unique": 8575
+    }
+  },
+  "traffic_numeric_summary": {
+    "visitors": {
+      "count": 395.0,
+      "mean": 912.6810126582278,
+      "std": 153.5233559803173,
+      "min": 529.0,
+      "25%": 799.5,
+      "50%": 909.0,
+      "75%": 1020.0,
+      "max": 1283.0,
+      "missing": 0,
+      "unique": 286
+    },
+    "marketing_spend": {
+      "count": 395.0,
+      "mean": 390.5221772151899,
+      "std": 66.8782039628642,
+      "min": 284.98,
+      "25%": 353.15,
+      "50%": 378.91,
+      "75%": 408.96,
+      "max": 697.13,
+      "missing": 0,
+      "unique": 387
+    },
+    "orders": {
+      "count": 395.0,
+      "mean": 51.86582278481013,
+      "std": 12.136270324102153,
+      "min": 23.0,
+      "25%": 43.0,
+      "50%": 52.0,
+      "75%": 59.0,
+      "max": 93.0,
+      "missing": 0,
+      "unique": 63
+    },
+    "revenue": {
+      "count": 395.0,
+      "mean": 14103.702683544305,
+      "std": 7131.335053272699,
+      "min": 5217.54,
+      "25%": 10996.015,
+      "50%": 13120.17,
+      "75%": 16057.470000000001,
+      "max": 117640.62,
+      "missing": 0,
+      "unique": 395
+    }
+  },
+  "category_counts": {
+    "category": {
+      "Snacks": 2169,
+      "Beverages": 1809,
+      "Stationery": 1757,
+      "Books": 1187,
+      "Merch": 1141,
+      "Electronics": 937
+    },
+    "payment_mode": {
+      "UPI": 4511,
+      "Card": 2226,
+      "Cash": 1347,
+      "NetBanking": 916
+    }
+  },
+  "customer_category_counts": {
+    "campus_zone": {
+      "North": 361,
+      "South": 335,
+      "West": 259,
+      "East": 245
+    },
+    "plan_tier": {
+      "Basic": 605,
+      "Standard": 418,
+      "Premium": 177
+    }
+  },
+  "correlation_matrix": {
+    "unit_price": {
+      "unit_price": 1.0,
+      "quantity": -0.008,
+      "discount_pct": -0.009,
+      "delivery_days": 0.017,
+      "rating": 0.004,
+      "line_total": 0.868
+    },
+    "quantity": {
+      "unit_price": -0.008,
+      "quantity": 1.0,
+      "discount_pct": 0.007,
+      "delivery_days": 0.022,
+      "rating": -0.024,
+      "line_total": 0.258
+    },
+    "discount_pct": {
+      "unit_price": -0.009,
+      "quantity": 0.007,
+      "discount_pct": 1.0,
+      "delivery_days": 0.016,
+      "rating": -0.024,
+      "line_total": -0.042
+    },
+    "delivery_days": {
+      "unit_price": 0.017,
+      "quantity": 0.022,
+      "discount_pct": 0.016,
+      "delivery_days": 1.0,
+      "rating": -0.17,
+      "line_total": 0.028
+    },
+    "rating": {
+      "unit_price": 0.004,
+      "quantity": -0.024,
+      "discount_pct": -0.024,
+      "delivery_days": -0.17,
+      "rating": 1.0,
+      "line_total": -0.002
+    },
+    "line_total": {
+      "unit_price": 0.868,
+      "quantity": 0.258,
+      "discount_pct": -0.042,
+      "delivery_days": 0.028,
+      "rating": -0.002,
+      "line_total": 1.0
+    }
+  },
+  "orders_by_zone": {
+    "North": {
+      "count": 2671,
+      "mean": 1078.97,
+      "median": 332.55,
+      "std": 1967.51
+    },
+    "South": {
+      "count": 2497,
+      "mean": 1076.07,
+      "median": 339.54,
+      "std": 1858.0
+    },
+    "West": {
+      "count": 1995,
+      "mean": 1045.55,
+      "median": 341.34,
+      "std": 1847.54
+    },
+    "East": {
+      "count": 1837,
+      "mean": 1029.45,
+      "median": 357.9,
+      "std": 1747.64
+    }
+  },
+  "payment_by_category": {
+    "Card": {
+      "Beverages": 440,
+      "Books": 283,
+      "Electronics": 222,
+      "Merch": 299,
+      "Snacks": 529,
+      "Stationery": 453
+    },
+    "Cash": {
+      "Beverages": 278,
+      "Books": 160,
+      "Electronics": 131,
+      "Merch": 177,
+      "Snacks": 339,
+      "Stationery": 262
+    },
+    "NetBanking": {
+      "Beverages": 205,
+      "Books": 117,
+      "Electronics": 98,
+      "Merch": 112,
+      "Snacks": 199,
+      "Stationery": 185
+    },
+    "UPI": {
+      "Beverages": 886,
+      "Books": 627,
+      "Electronics": 486,
+      "Merch": 553,
+      "Snacks": 1102,
+      "Stationery": 857
+    }
+  },
+  "time_series": {
+    "first_date": "2025-07-01",
+    "last_date": "2026-07-30",
+    "total": 5570962.5600000005,
+    "trend_slope_per_day": 21.43,
+    "weekday_means": {
+      "Friday": 15715.7,
+      "Monday": 12806.3,
+      "Saturday": 11209.0,
+      "Sunday": 11836.2,
+      "Thursday": 15077.9,
+      "Tuesday": 15561.8,
+      "Wednesday": 16434.1
+    },
+    "monthly_means": {
+      "2025-07": 11404.5,
+      "2025-08": 12593.9,
+      "2025-09": 13053.1,
+      "2025-10": 12674.6,
+      "2025-11": 12656.3,
+      "2025-12": 11370.4,
+      "2026-01": 17871.1,
+      "2026-02": 15264.6,
+      "2026-03": 13913.9,
+      "2026-04": 15312.4,
+      "2026-05": 15037.1,
+      "2026-06": 16017.3,
+      "2026-07": 16385.0
+    }
+  },
+  "takeaways": [
+    "Revenue shows an overall upward trend with a repeatable weekly rhythm.",
+    "Higher-rated orders cluster around shorter delivery times.",
+    "Premium-tier customers generate a disproportionate share of order value.",
+    "Exam months create a predictable dip that should not be mistaken for decline."
+  ]
+}

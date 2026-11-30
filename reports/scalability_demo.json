@@ -1,0 +1,9 @@
+{
+  "file": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\raw\\traffic_hourly_large.csv",
+  "rows": 50000,
+  "engine": "dask",
+  "mean_visitors": 499.89,
+  "total_revenue": 80034917.34,
+  "north_revenue": 19896681.62,
+  "partitions": 1
+}

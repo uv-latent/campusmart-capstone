@@ -1,0 +1,214 @@
+{
+  "generated_at_utc": "2026-11-30T15:31:44.072793+00:00",
+  "seed": 42,
+  "version": "v1.0",
+  "files": [
+    {
+      "path": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\raw\\customers_raw.csv",
+      "bytes": 121458,
+      "sha256": "7689b466caa1cbba7b06640551475fb5c399111be94f2578a501a13d1aa91c32",
+      "columns": [
+        "customer_id",
+        "name",
+        "age",
+        "campus_zone",
+        "city",
+        "plan_tier",
+        "preferred_category",
+        "signup_date",
+        "loyalty_points",
+        "email"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\raw\\orders_raw.csv",
+      "bytes": 1044432,
+      "sha256": "dcdac133f184e68988c8b9730fd403c2f58ec5d9da201875f4976758d884602b",
+      "columns": [
+        "order_id",
+        "customer_id",
+        "order_date",
+        "category",
+        "unit_price",
+        "quantity",
+        "discount_pct",
+        "payment_mode",
+        "delivery_days",
+        "rating",
+        "review_text",
+        "returned_flag",
+        "line_total"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\raw\\daily_traffic_raw.csv",
+      "bytes": 16270,
+      "sha256": "80cee5e62543871352c901384a68314fbecb8ca85e576378dcc9b3a0361afc10",
+      "columns": [
+        "date",
+        "visitors",
+        "marketing_spend",
+        "campaign_flag",
+        "exam_period_flag",
+        "weekend_flag",
+        "orders",
+        "revenue"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\raw\\traffic_hourly_large.csv",
+      "bytes": 1919506,
+      "sha256": "f38720012bce185da7aa572c9d6017b5481d933b990c5ebb3e64c86772e310c6",
+      "columns": [
+        "timestamp",
+        "store_id",
+        "visitors",
+        "revenue"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\raw\\products.xlsx",
+      "bytes": 6576,
+      "sha256": "c72603ce4dcc1c3f914c95228b5f9ae974626706172b72a0943012c1bef36f4b"
+    },
+    {
+      "path": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\raw\\api_customers.json",
+      "bytes": 16839,
+      "sha256": "aac9bfa47202cf5a448e5ca843bad50442a6f1ee967dcfb10a4bbadc267ee26c"
+    },
+    {
+      "path": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\raw\\campusmart.db",
+      "bytes": 1384448,
+      "sha256": "1a02e30adb61d5091f9065568ec777960ee174a8e18a98e3428427fb782b97b7"
+    },
+    {
+      "path": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\processed\\customers_clean_v1.0_seed42.csv",
+      "bytes": 161913,
+      "sha256": "c04b1de2aaef86f79c2b5c392d65d20e050745ca89bc27df7c5762a4bf7558fd",
+      "columns": [
+        "customer_id",
+        "name",
+        "age",
+        "campus_zone",
+        "city",
+        "plan_tier",
+        "preferred_category",
+        "signup_date",
+        "loyalty_points",
+        "email",
+        "email_domain",
+        "campus_region"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\processed\\customer_features_v1.0_seed42.csv",
+      "bytes": 785447,
+      "sha256": "c4a93c9c5fad22aa001cd671f3dde10c109145f8462e7ba46ed6df9fee5b4844",
+      "columns": [
+        "customer_id",
+        "name",
+        "age",
+        "campus_zone",
+        "city",
+        "plan_tier",
+        "preferred_category",
+        "signup_date",
+        "loyalty_points",
+        "email",
+        "email_domain",
+        "campus_region",
+        "order_count",
+        "total_spend",
+        "avg_order_value",
+        "avg_rating",
+        "avg_discount",
+        "avg_delivery_days",
+        "category_diversity",
+        "return_rate",
+        "review_text",
+        "days_since_last_order",
+        "outcome_orders",
+        "outcome_spend",
+        "is_high_value_next_30d",
+        "future_order_flag",
+        "plan_tier_ordinal",
+        "total_spend_log",
+        "total_spend_boxcox",
+        "signup_year",
+        "signup_month",
+        "signup_dayofweek",
+        "signup_is_weekend",
+        "review_length",
+        "review_word_count",
+        "positive_word_count",
+        "negative_word_count",
+        "store_visitors_at_signup",
+        "store_visitors_lag1",
+        "store_visitors_rolling3",
+        "store_visitors_rolling7",
+        "signup_campaign_flag"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\processed\\daily_traffic_clean_v1.0_seed42.csv",
+      "bytes": 28167,
+      "sha256": "fc4c48f54ab960ef6ab60985e1711869160f9d88ded5c43ba6875c32f8cb0e24",
+      "columns": [
+        "date",
+        "visitors",
+        "marketing_spend",
+        "campaign_flag",
+        "exam_period_flag",
+        "weekend_flag",
+        "orders",
+        "revenue",
+        "visitors_iqr_outlier",
+        "visitors_zscore",
+        "visitors_is_outlier",
+        "revenue_iqr_outlier",
+        "revenue_zscore",
+        "revenue_is_outlier",
+        "revenue_capped"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\processed\\orders_clean_v1.0_seed42.csv",
+      "bytes": 1556426,
+      "sha256": "2190923249498d58fb706c3f28548bcd550884917c883791d97dfaba6f2ed840",
+      "columns": [
+        "order_id",
+        "customer_id",
+        "order_date",
+        "category",
+        "unit_price",
+        "quantity",
+        "discount_pct",
+        "payment_mode",
+        "delivery_days",
+        "rating",
+        "review_text",
+        "returned_flag",
+        "line_total",
+        "net_revenue",
+        "order_month",
+        "order_dow",
+        "is_weekend_order",
+        "unit_price_iqr_outlier",
+        "unit_price_zscore",
+        "unit_price_is_outlier",
+        "line_total_iqr_outlier",
+        "line_total_zscore",
+        "line_total_is_outlier",
+        "delivery_days_iqr_outlier",
+        "delivery_days_zscore",
+        "delivery_days_is_outlier",
+        "line_total_capped"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\dashboards\\campusmart_dashboard.html",
+      "bytes": 4911050,
+      "sha256": "5b23378979f85575f0d63b9fa077db92dc3c6d56367311ff23456fa2da34d962"
+    }
+  ]
+}

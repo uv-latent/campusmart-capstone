@@ -1,0 +1,62 @@
+{
+  "project": "CampusMart AI-Ready Data Pipeline",
+  "seed": 42,
+  "version": "v1.0",
+  "profile_engine": "pandas-fallback",
+  "validation_passed": true,
+  "best_model": "logreg_baseline",
+  "best_metrics": {
+    "accuracy": 0.6625,
+    "precision": 0.3061,
+    "recall": 0.6977,
+    "f1": 0.4255,
+    "roc_auc": 0.7199
+  },
+  "target": {
+    "cutoff_date": "2026-06-30",
+    "outcome_end_date": "2026-07-30",
+    "spend_threshold": 677.58,
+    "positive_rate": 0.18,
+    "customers": 1200,
+    "leakage_column_added": "future_order_flag"
+  },
+  "ethics_passed": true,
+  "leakage_columns_detected": [],
+  "dashboard_takeaways": {
+    "revenue": "Takeaway: the long-term trend is positive; the May/December dip is seasonality, not decline.",
+    "zone": "Takeaway: the top zone's average order is materially higher, so campaigns should be zone-aware.",
+    "marketing": "Takeaway: campaign days cluster at the high spend/high revenue end of the relationship.",
+    "category": "Takeaway: high-frequency low-price categories fund volume; electronics supplies most value."
+  },
+  "static_images": {
+    "histogram": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\dashboards\\static\\01_order_value_histogram.png",
+    "boxplot": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\dashboards\\static\\02_order_value_by_category_boxplot.png",
+    "scatter": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\dashboards\\static\\03_delivery_vs_rating_scatter.png",
+    "heatmap": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\dashboards\\static\\04_correlation_heatmap.png",
+    "time_series": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\dashboards\\static\\05_revenue_trend.png",
+    "dashboard_preview": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\dashboards\\campusmart_dashboard_preview.png"
+  },
+  "evidence_screenshots": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\reports\\evidence_screenshots.png",
+  "multimedia_demo": {
+    "shape": [
+      8,
+      8
+    ],
+    "mean_intensity": 0.4021,
+    "std_intensity": 0.2659,
+    "dark_pixel_ratio": 0.75,
+    "horizontal_edge_strength": 0.1239,
+    "note": "Pixels are features here; CNNs would learn them automatically.",
+    "image_path": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\reports\\synthetic_thumbnail.png"
+  },
+  "dask_demo": {
+    "file": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\data\\raw\\traffic_hourly_large.csv",
+    "rows": 50000,
+    "engine": "dask",
+    "mean_visitors": 499.89,
+    "total_revenue": 80034917.34,
+    "north_revenue": 19896681.62,
+    "partitions": 1
+  },
+  "pyspark_notes": "C:\\Users\\Utkarsh\\OneDrive\\Desktop\\Data Visualisation Capstone Project\\reports\\pyspark_production_notes.md"
+}

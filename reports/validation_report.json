@@ -1,0 +1,179 @@
+{
+  "all_passed": true,
+  "datasets": [
+    {
+      "dataset": "customers",
+      "passed": true,
+      "rows": 1200,
+      "checks": [
+        {
+          "check": "required_columns",
+          "passed": true,
+          "detail": "missing=[]"
+        },
+        {
+          "check": "no_missing_required",
+          "passed": true,
+          "detail": "missing_cells=0"
+        },
+        {
+          "check": "range:age",
+          "passed": true,
+          "detail": "out_of_range_rows=0"
+        },
+        {
+          "check": "range:loyalty_points",
+          "passed": true,
+          "detail": "out_of_range_rows=0"
+        },
+        {
+          "check": "category:campus_zone",
+          "passed": true,
+          "detail": "invalid_rows=0"
+        },
+        {
+          "check": "category:city",
+          "passed": true,
+          "detail": "invalid_rows=0"
+        },
+        {
+          "check": "category:plan_tier",
+          "passed": true,
+          "detail": "invalid_rows=0"
+        },
+        {
+          "check": "unique:customer_id",
+          "passed": true,
+          "detail": "duplicates=0"
+        },
+        {
+          "check": "parseable_date:signup_date",
+          "passed": true,
+          "detail": "unparseable=0"
+        },
+        {
+          "check": "email_format:email",
+          "passed": true,
+          "detail": "invalid=0"
+        }
+      ]
+    },
+    {
+      "dataset": "orders",
+      "passed": true,
+      "rows": 9000,
+      "checks": [
+        {
+          "check": "required_columns",
+          "passed": true,
+          "detail": "missing=[]"
+        },
+        {
+          "check": "no_missing_required",
+          "passed": true,
+          "detail": "missing_cells=0"
+        },
+        {
+          "check": "range:unit_price",
+          "passed": true,
+          "detail": "out_of_range_rows=0"
+        },
+        {
+          "check": "range:quantity",
+          "passed": true,
+          "detail": "out_of_range_rows=0"
+        },
+        {
+          "check": "range:discount_pct",
+          "passed": true,
+          "detail": "out_of_range_rows=0"
+        },
+        {
+          "check": "range:rating",
+          "passed": true,
+          "detail": "out_of_range_rows=0"
+        },
+        {
+          "check": "range:delivery_days",
+          "passed": true,
+          "detail": "out_of_range_rows=0"
+        },
+        {
+          "check": "category:category",
+          "passed": true,
+          "detail": "invalid_rows=0"
+        },
+        {
+          "check": "category:payment_mode",
+          "passed": true,
+          "detail": "invalid_rows=0"
+        },
+        {
+          "check": "unique:order_id",
+          "passed": true,
+          "detail": "duplicates=0"
+        },
+        {
+          "check": "parseable_date:order_date",
+          "passed": true,
+          "detail": "unparseable=0"
+        }
+      ]
+    },
+    {
+      "dataset": "daily_traffic",
+      "passed": true,
+      "rows": 395,
+      "checks": [
+        {
+          "check": "required_columns",
+          "passed": true,
+          "detail": "missing=[]"
+        },
+        {
+          "check": "no_missing_required",
+          "passed": true,
+          "detail": "missing_cells=0"
+        },
+        {
+          "check": "range:visitors",
+          "passed": true,
+          "detail": "out_of_range_rows=0"
+        },
+        {
+          "check": "range:marketing_spend",
+          "passed": true,
+          "detail": "out_of_range_rows=0"
+        },
+        {
+          "check": "range:orders",
+          "passed": true,
+          "detail": "out_of_range_rows=0"
+        },
+        {
+          "check": "range:revenue",
+          "passed": true,
+          "detail": "out_of_range_rows=0"
+        },
+        {
+          "check": "unique:date",
+          "passed": true,
+          "detail": "duplicates=0"
+        },
+        {
+          "check": "parseable_date:date",
+          "passed": true,
+          "detail": "unparseable=0"
+        }
+      ]
+    }
+  ],
+  "dimensions": [
+    "accuracy",
+    "completeness",
+    "consistency",
+    "validity",
+    "uniqueness",
+    "timeliness"
+  ]
+}

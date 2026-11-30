@@ -1,0 +1,4 @@
+run_name,run_id,model,seed,test_size,smote_k,n_train,n_features,accuracy,precision,recall,f1,roc_auc
+logreg_baseline,1aafd8f20c4442e790bb2b4cdbb365d9,logreg_baseline,42,0.2,0,960,31,0.6625,0.3061,0.6977,0.4255,0.7199
+rf_smote,d6025f5cbd30456fbbea55b429ff24a1,rf_smote,42,0.2,5,960,31,0.825,0.5455,0.1395,0.2222,0.6865
+rf_embedded_selection,67a453c31e284d73b52c368a762e9d41,rf_embedded_selection,42,0.2,5,960,31,0.8292,0.55,0.2558,0.3492,0.6727
