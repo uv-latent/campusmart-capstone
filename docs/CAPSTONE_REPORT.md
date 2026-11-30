@@ -1,6 +1,8 @@
 # CampusMart: AI-Ready Data Engineering and Visualization Workflow
 
 **Course:** AML001 — Data Handling, Visualization & Feature Engineering  
+**Submitted by:** Utkarsh Verma · **Roll Number:** 2601060046  
+**GitHub profile:** https://github.com/uv-latent  
 **Unit coverage:** Sessions 1–45 (Units 1–4)  
 **Version:** {{VERSION}} · **Random seed:** {{SEED}} · **Data:** 100% synthetic, generated locally
 

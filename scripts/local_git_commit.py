@@ -59,7 +59,7 @@ def main() -> None:
         raise SystemExit("No files matched; nothing to commit.")
 
     porcelain.add(str(ROOT), paths)
-    identity = "Capstone Build Agent <capstone@campusmart.example>"
+    identity = "Utkarsh Verma <2601060046+uv-latent@users.noreply.github.com>"
     commit_id = porcelain.commit(
         str(ROOT), args.message, author=identity, committer=identity
     )

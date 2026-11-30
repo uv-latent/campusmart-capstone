@@ -1,6 +1,8 @@
 # CampusMart — AI-Ready Data Engineering & Visualization Capstone
 
 **Course:** AML001 · Data Handling, Visualization & Feature Engineering  
+**Author:** Utkarsh Verma · Roll Number: 2601060046  
+**GitHub profile:** https://github.com/uv-latent  
 **Coverage:** all 45 sessions across Units 1–4  
 **Data policy:** 100% synthetic data generated locally — no real customer, student or transaction data  
 **Deliverables:** scripts, 8 notebooks, sample data, dashboards, exported model, tests, PDF report, Git history
@@ -102,10 +104,10 @@ See [`docs/session_mapping.md`](docs/session_mapping.md) for the complete S1–S
 
 ## 7. Git history and GitHub push
 
-The repository includes a real local Git history created with the pure-Python `dulwich` helper (the course machine did not have the Git CLI installed). To push from a machine with Git:
+The repository includes a real local Git history created with the pure-Python `dulwich` helper (the course machine did not have the Git CLI installed). Create a repository under the author profile `https://github.com/uv-latent` (suggested name: `campusmart-capstone`), then push from a machine with Git:
 
 ```bash
-git remote add origin https://github.com/<your-username>/<your-repo>.git
+git remote add origin https://github.com/uv-latent/<your-repo>.git
 git branch -M main
 git push -u origin main
 ```

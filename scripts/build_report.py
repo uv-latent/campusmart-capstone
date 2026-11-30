@@ -198,7 +198,10 @@ def render_markdown(md_path: Path, output_path: Path) -> None:
         canvas.saveState()
         canvas.setFont("Helvetica", 8)
         canvas.setFillColor(colors.HexColor("#6b7a85"))
-        canvas.drawString(2 * cm, 1.1 * cm, "CampusMart Capstone · AML001 · Synthetic data · Seed 42")
+        canvas.drawString(
+            2 * cm, 1.1 * cm,
+            "Utkarsh Verma (2601060046) · CampusMart Capstone · AML001 · Synthetic data · Seed 42",
+        )
         canvas.drawRightString(A4[0] - 2 * cm, 1.1 * cm, f"Page {doc.page}")
         canvas.restoreState()
 
