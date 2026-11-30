@@ -73,32 +73,32 @@ def inline(text: str) -> str:
 def build_styles():
     ss = getSampleStyleSheet()
     ss.add(ParagraphStyle(
-        "DVTitle", parent=ss["Title"], fontSize=24, textColor=colors.HexColor("#176b87"),
+        "DVTitle", parent=ss["Title"], fontSize=24, textColor=colors.black,
         spaceAfter=18,
     ))
     ss.add(ParagraphStyle(
-        "DVH1", parent=ss["Heading1"], fontSize=16, textColor=colors.HexColor("#176b87"),
+        "DVH1", parent=ss["Heading1"], fontSize=16, textColor=colors.black,
         spaceBefore=16, spaceAfter=8,
     ))
     ss.add(ParagraphStyle(
-        "DVH2", parent=ss["Heading2"], fontSize=12.5, textColor=colors.HexColor("#2a9d8f"),
+        "DVH2", parent=ss["Heading2"], fontSize=12.5, textColor=colors.black,
         spaceBefore=12, spaceAfter=6,
     ))
     ss.add(ParagraphStyle(
         "DVBody", parent=ss["BodyText"], fontSize=9.5, leading=14, alignment=TA_JUSTIFY,
-        spaceAfter=7,
+        spaceAfter=7, textColor=colors.black,
     ))
     ss.add(ParagraphStyle(
         "DVBullet", parent=ss["BodyText"], fontSize=9.5, leading=13, leftIndent=14,
-        bulletIndent=4, spaceAfter=3,
+        bulletIndent=4, spaceAfter=3, textColor=colors.black,
     ))
     ss.add(ParagraphStyle(
         "DVCaption", parent=ss["BodyText"], fontSize=8.5, leading=11,
-        textColor=colors.HexColor("#5c6b75"), alignment=1, spaceAfter=12,
+        textColor=colors.black, alignment=1, spaceAfter=12,
     ))
     ss.add(ParagraphStyle(
         "DVCode", parent=ss["Code"], fontSize=8, leading=10.5,
-        backColor=colors.HexColor("#f2f5f7"), borderPadding=6,
+        backColor=colors.white, borderPadding=6, textColor=colors.black,
     ))
     return ss
 
@@ -165,9 +165,13 @@ def render_markdown(md_path: Path, output_path: Path) -> None:
                 col_width = available_width / ncols
                 tbl = Table(rows, colWidths=[col_width] * ncols, repeatRows=1)
                 tbl.setStyle(TableStyle([
-                    ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#dcebf1")),
-                    ("TEXTCOLOR", (0, 0), (-1, 0), colors.HexColor("#123f50")),
-                    ("GRID", (0, 0), (-1, -1), 0.4, colors.HexColor("#b8c9d4")),
+                    ("BACKGROUND", (0, 0), (-1, -1), colors.white),
+                    ("TEXTCOLOR", (0, 0), (-1, -1), colors.black),
+                    ("LINEABOVE", (0, 0), (-1, 0), 0.8, colors.black),
+                    ("LINEBELOW", (0, 0), (-1, 0), 0.8, colors.black),
+                    ("LINEBELOW", (0, -1), (-1, -1), 0.8, colors.black),
+                    ("INNERGRID", (0, 0), (-1, -1), 0.25, colors.black),
+                    ("BOX", (0, 0), (-1, -1), 0.8, colors.black),
                     ("VALIGN", (0, 0), (-1, -1), "TOP"),
                     ("LEFTPADDING", (0, 0), (-1, -1), 5),
                     ("RIGHTPADDING", (0, 0), (-1, -1), 5),
@@ -197,7 +201,7 @@ def render_markdown(md_path: Path, output_path: Path) -> None:
     def footer(canvas, doc):
         canvas.saveState()
         canvas.setFont("Helvetica", 8)
-        canvas.setFillColor(colors.HexColor("#6b7a85"))
+        canvas.setFillColor(colors.black)
         canvas.drawString(
             2 * cm, 1.1 * cm,
             "Utkarsh Verma (2601060046) · CampusMart Capstone · AML001 · Synthetic data · Seed 42",
