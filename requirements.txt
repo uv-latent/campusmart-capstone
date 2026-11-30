@@ -1,0 +1,38 @@
+# Recommended interpreter: Python 3.12 (validated in this environment).
+# scipy 1.18 / numpy 2.5 compiled extensions are blocked by this machine's
+# Application Control policy, so the validated compatible pair is pinned below.
+# Core data stack
+numpy>=2.0,<2.5
+pandas>=2.2,<3
+scipy>=1.14,<1.16
+scikit-learn>=1.6
+imbalanced-learn>=0.14
+
+# Visualization and dashboards
+matplotlib>=3.9
+seaborn>=0.13
+plotly>=6.0
+
+# Data sources / serialization / tracking
+requests>=2.32
+openpyxl>=3.1
+SQLAlchemy>=2.0,<2.1
+joblib>=1.4
+mlflow>=2.22,<3
+PyYAML>=6.0
+
+# Scalability demo
+dask[dataframe]>=2025.1
+
+# Reporting
+reportlab>=4.2
+
+# Testing
+pytest>=8.3
+
+# Local Git history helper (Git CLI is not assumed to be installed)
+dulwich>=0.22
+
+# Optional (not required; code falls back gracefully)
+# ydata-profiling>=4.16
+# umap-learn>=0.5

@@ -1,0 +1,39 @@
+project:
+  name: "CampusMart AI-Ready Data Pipeline"
+  code: "AML001-CAPSTONE"
+  seed: 42
+  version: "v1.0"
+
+paths:
+  root: "."
+  raw: "data/raw"
+  interim: "data/interim"
+  processed: "data/processed"
+  dashboards: "dashboards"
+  reports: "reports"
+  models: "models"
+  docs: "docs"
+
+data:
+  n_customers: 1200
+  n_orders: 9000
+  start_date: "2025-07-01"
+  cutoff_date: "2026-06-30"
+  outcome_end_date: "2026-07-30"
+  large_traffic_rows: 50000
+
+api:
+  host: "127.0.0.1"
+  port: 8765
+  base_url: "http://127.0.0.1:8765"
+
+model:
+  test_size: 0.2
+  smote_k_neighbors: 5
+  rfe_features: 8
+  pca_components: 2
+  tsne_perplexity: 25
+
+tracking:
+  experiment_name: "campusmart_high_value"
+  tracking_uri: "sqlite:///mlflow.db"

@@ -1,0 +1,24 @@
+# Environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated but reproducible heavy artifacts
+mlruns/
+mlflow.db
+*.db-journal
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep generated data, dashboards and models in the repository for faculty review
+# data/raw, data/processed, dashboards, reports, models and docs/CAPSTONE_REPORT.pdf
+# are intentionally NOT ignored.
