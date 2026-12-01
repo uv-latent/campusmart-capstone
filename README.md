@@ -1,7 +1,8 @@
 # CampusMart — AI-Ready Data Engineering & Visualization Capstone
 
 **Course:** AML001 · Data Handling, Visualization & Feature Engineering  
-**Author:** Utkarsh Verma · Roll Number: 2601060046  
+**Author:** Utkarsh Verma · 
+**Roll Number:** 2601060046  
 **GitHub profile:** https://github.com/uv-latent  
 **Repository URL:** https://github.com/uv-latent/campusmart-capstone/blob/main/README.md
 
