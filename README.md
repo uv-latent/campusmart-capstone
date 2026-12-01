@@ -4,6 +4,7 @@
 **Author:** Utkarsh Verma · Roll Number: 2601060046  
 **GitHub profile:** https://github.com/uv-latent  
 **Coverage:** all 45 sessions across Units 1–4  
+**Repository URL:** https://github.com/uv-latent/campusmart-capstone/blob/main/README.md
 **Deliverables:** scripts, 8 notebooks, sample data, dashboards, exported model, tests, PDF report, Git history
 
 ---
