@@ -3,9 +3,7 @@
 **Course:** AML001 · Data Handling, Visualization & Feature Engineering  
 **Author:** Utkarsh Verma · Roll Number: 2601060046  
 **GitHub profile:** https://github.com/uv-latent  
-**Coverage:** all 45 sessions across Units 1–4  
 **Repository URL:** https://github.com/uv-latent/campusmart-capstone/blob/main/README.md
-
 
 ---
 
